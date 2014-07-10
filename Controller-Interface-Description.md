@@ -147,30 +147,30 @@ This interface also provides the current status of the access points which can b
 </tr>
 
 <tr>
-<td><code>/api/accesspoints</code></td>
+<td><code>/api/accesspoint</code></td>
 <td>GET</td>
 <td>Returns a list (URLs) of attached access points.</td>
 </tr>
 
 <tr>
-<td><code>/api/accesspoints/{id}</code></td>
+<td><code>/api/accesspoint/{id}</code></td>
 <td>GET</td>
 <td>Returns the current status of an access point.</td>
 </tr>
 </table>
 
 ### Messages
-#### GET <code>/api/accesspoints</code>
+#### GET <code>/api/accesspoint</code>
 * Response:
 ```json
 [
-"/api/accesspoints/9d7034c5008b11e4b714c8bcc8a0a80d",
-"/api/accesspoints/5e8e61d100fd11e4bfafc8bcc8a0a80d",
-"/api/accesspoints/57ae409e00fd11e4a3dec8bcc8a0a80d"
+"/api/accesspoint/9d7034c5008b11e4b714c8bcc8a0a80d",
+"/api/accesspoint/5e8e61d100fd11e4bfafc8bcc8a0a80d",
+"/api/accesspoint/57ae409e00fd11e4a3dec8bcc8a0a80d"
 ]
 ```
 
-#### GET <code>/api/accesspoints/{id}</code>
+#### GET <code>/api/accesspoint/{id}</code>
 * Response:
 ```json
 {
