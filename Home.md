@@ -1,7 +1,7 @@
 Welcome to the GTDemo-2015 wiki!
 
 ### Architecture
-TODO
+* [Demo Architecture Overview](https://github.com/mobimesh/GTDemo-2015/wiki/Demo-Architecture-Overview)
 
 ### Interfaces
 * [Controller interface description (public RESTful interface)](https://github.com/mobimesh/GTDemo-2015/wiki/Controller-Interface-Description)
