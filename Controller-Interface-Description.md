@@ -93,14 +93,17 @@ TODO: Extend this: How is ongoing data transmission (e.g. video stream) on UE de
 * Response:
 ```json
 {
-    "uuid": "5e8e61d100fd11e4bfafc8bcc8a0a80d",
-    "device_id": "device-identifier-1",
-    "location_service_id": "node1",
-    "position_x": 1234,
-    "position_y": 678,
     "display_state": 0,
+    "uuid": "ff0616e10b4711e4a2adc8bcc8a0a80d",
+    "registered_at": "Mon, 14 Jul 2014 13:14:17 -0000",
+    "uri": "/api/ue/ff0616e10b4711e4a2adc8bcc8a0a80d",
+    "updated_at": "Mon, 14 Jul 2014 13:14:17 -0000",
     "active_application": "com.android.browser",
-    "assigned_accesspoint": "/api/accesspoints/57ae409e00fd11e4a3dec8bcc8a0a80d",
+    "assigned_accesspoint": "/api/accesspoint/fe36d68c0b4711e49019c8bcc8a0a80d",
+    "position_x": 0.0,
+    "position_y": 0.0,
+    "location_service_id": "node1",
+    "device_id": "device-1"
 }
 ```
 TODO: Extend this...
@@ -130,7 +133,7 @@ We will use a 3rd party location service in the demo. So the location of a UE is
 {
     "location_service_id": "node1",
     "position_x": 0,
-    "position_y": 0,
+    "position_y": 0
 }
 ```
 TODO: What is the correct location format of the location service?
@@ -174,15 +177,19 @@ This interface also provides the current status of the access points which can b
 * Response:
 ```json
 {
-    "uuid": "5e8e61d100fd11e4bfafc8bcc8a0a80d",
-    "accesspoint_id": "accesspoint-1",
-    "position_x": 1234,
-    "position_y": 678,
-    "power_state": 0,
-    "assigned_ue": [
-        "/api/ue/57ae409e00fd11e4a3dec8bcc8a0a80d",
-        "/api/ue/5e8e61d100fd11e4bfafc8bcc8a0a80d",
+    "uuid": "fe36d68c0b4711e49019c8bcc8a0a80d",
+    "uri": "/api/accesspoint/fe36d68c0b4711e49019c8bcc8a0a80d",
+    "registered_at": "Mon, 14 Jul 2014 13:14:16 -0000",
+    "position_x": 100.0,
+    "position_y": 100.0,
+    "assigned_ue_list": [
+        "/api/ue/fee4203a0b4711e4af87c8bcc8a0a80d",
+        "/api/ue/fee74f4f0b4711e49673c8bcc8a0a80d",
+        "/api/ue/fee8f42b0b4711e4adb8c8bcc8a0a80d"
     ],
+    "power_state": 0,
+    "device_id": "AP1",
+    "ssid": "WLAN1"
 }
 ```
 TODO: Which AP states do we have? On/Off? More?
