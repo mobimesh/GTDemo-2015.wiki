@@ -21,4 +21,12 @@ The AP power control layer is responsible to control the power management of the
 #### Backend Architecture:
 [[images/controller_architecture.png]]
 
+## UE <-> Backend Communication
+
+The following MSC describes the communication between UE and the backend when a user starts to use a data service (e.g. video stream) on the UE.
+
+Note: The MSC is just a first idea and far from being complete.
+
+[[images/msc_testbed.png]]
+
 
