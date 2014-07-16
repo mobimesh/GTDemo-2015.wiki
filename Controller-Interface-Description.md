@@ -213,7 +213,7 @@ This interface provides access to the network infrastructure so that controller 
 </table>
 
 ### Messages
-#### POST <code>/api/network/{mac}</code>
+#### POST <code>/api/network/client/{mac}</code>
 * Request:
 ```json
 {
