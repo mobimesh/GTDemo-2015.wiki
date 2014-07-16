@@ -12,7 +12,7 @@ This interface can be used by four other components:
 * **UE --> Controller:** UE registers itself and updates its context (status) e.g. display on/off or stream on/off.
 * **Location Service --> Controller:** The 3rd party location service can inject location information of registered UE.
 * **GUI <-- Controller:** The GUI can use this interface to pull the current system state e.g. the context of the UEs or the status of the access points.
-* **Controller --> Network Manager:** The Controller can interact with the network infrastructure (e.g. access points) by making requests to the Network Manager.
+* **Controller --> Network Manager:** The Controller can interact with the data network infrastructure (e.g. access points) by making requests to the Network Manager.
 
 
 ## User Equipment
@@ -188,12 +188,12 @@ This interface also provides the current status of the access points which can b
         "/api/ue/fee74f4f0b4711e49673c8bcc8a0a80d",
         "/api/ue/fee8f42b0b4711e4adb8c8bcc8a0a80d"
     ],
-    "power_state": 0,
+    "power_state": "radio_on",
     "device_id": "AP1",
     "ssid": "WLAN1"
 }
 ```
-TODO: Which AP states do we have? On/Off? More?
+(for available power states see below)
 
 ## Network manager
 This interface provides access to the network infrastructure so that controller can issue real-time configuration commands to the access points.
@@ -210,6 +210,27 @@ This interface provides access to the network infrastructure so that controller 
 <td>POST</td>
 <td>Changes the enabled access points for the specified MAC address.</td>
 </tr>
+
+<tr>
+<td><code>/api/network/accesspoint</code></td>
+<td>GET</td>
+<td>Retrieves the access points list, grouped by usage availability.</td>
+</tr>
+
+
+<tr>
+<td><code>/api/network/accesspoint/{uuid}/power_state</code></td>
+<td>GET</td>
+<td>Retrieves the access point power state.</td>
+</tr>
+
+
+<tr>
+<td><code>/api/network/accesspoint/{uuid}/power_state/{state}</code></td>
+<td>PUT</td>
+<td>Set the access point power state.</td>
+</tr>
+
 </table>
 
 ### Messages
@@ -228,3 +249,33 @@ This interface provides access to the network infrastructure so that controller 
 }
 ```
 * Response (POST): No data (HTTP Status: 204)
+
+#### GET <code>/api/network/accesspoint</code>
+* Response:
+```json
+{
+    "online": [
+        "9d7034c5008b11e4b714c8bcc8a0a80d",
+        "5e8e61d100fd11e4bfafc8bcc8a0a80d",
+        "57ae409e00fd11e4a3dec8bcc8a0a80d"
+    ],
+    "offline": [
+        "9d7034c5008b11e4b714c8bcc8a0a81d",
+        "5e8e61d100fd11e4bfafc8bcc8a0a81d",
+        "57ae409e00fd11e4a3dec8bcc8a0a81d"	
+    ]
+}
+```
+* "Offline" access points are the ones not available for usage since can't be controlled by the Network Manager (i.e. not powered, not reachable, out of order, etc.)
+
+#### GET <code>/api/network/accesspoint/{uuid}/power_state</code>
+* Response:
+```json
+{
+    "power_state": "radio_on"
+}
+```
+* Planned power states: "radio_on", "radio_off"
+
+#### PUT <code>/api/network/accesspoint/{uuid}/power_state/{state}</code>
+* Response (PUT): No data (HTTP Status: 204)
