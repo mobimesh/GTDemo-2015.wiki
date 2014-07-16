@@ -223,8 +223,14 @@ This interface provides access to the network infrastructure so that controller 
 * Request:
 ```json
 {
-enable_on: [ "9d7034c5008b11e4b714c8bcc8a0a80d", "393464c5008b11e4b714c8bcc8a92637" ],
-disable_on: [ "1d7034c5008b11e4b714c8bcc8a0a803", "a93464c5008b11e4b714c8bcc8a92632" ]
+    "enable_on": [
+        "9d7034c5008b11e4b714c8bcc8a0a80d",
+        "393464c5008b11e4b714c8bcc8a92637"
+    ],
+    "disable_on": [
+        "1d7034c5008b11e4b714c8bcc8a0a803",
+        "a93464c5008b11e4b714c8bcc8a92632"
+    ]
 }
 ```
 * Response (POST): No data (HTTP Status: 204)
