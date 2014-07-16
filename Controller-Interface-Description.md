@@ -206,12 +206,6 @@ This interface provides access to the network infrastructure so that controller 
 </tr>
 
 <tr>
-<td><code>/api/accesspoint</code></td>
-<td>GET</td>
-<td>Returns a list (URLs) of attached access points.</td>
-</tr>
-
-<tr>
 <td><code>/api/network/{mac}</code></td>
 <td>POST</td>
 <td>Changes the enabled access points for the specified MAC address.</td>
