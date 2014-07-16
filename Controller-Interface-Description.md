@@ -7,11 +7,12 @@ Interface description of the controller (backend) component used by UE, Location
 
 The controller component offers a RESTful interface which is available over the internet and over the local network.
 
-This interface can be used by three other components:
+This interface can be used by four other components:
 
 * **UE --> Controller:** UE registers itself and updates its context (status) e.g. display on/off or stream on/off.
 * **Location Service --> Controller:** The 3rd party location service can inject location information of registered UE.
 * **GUI <-- Controller:** The GUI can use this interface to pull the current system state e.g. the context of the UEs or the status of the access points.
+* **Controller --> Network Manager:** The Controller can interact with the network infrastructure (e.g. access points) by making requests to the Network Manager.
 
 
 ## User Equipment
@@ -193,3 +194,37 @@ This interface also provides the current status of the access points which can b
 }
 ```
 TODO: Which AP states do we have? On/Off? More?
+
+## Network manager
+This interface provides access to the network infrastructure so that controller can issue real-time configuration commands to the access points.
+
+<table>
+<tr>
+<th>Endpoint</th>
+<th>Method</th>
+<th>Description</th>
+</tr>
+
+<tr>
+<td><code>/api/accesspoint</code></td>
+<td>GET</td>
+<td>Returns a list (URLs) of attached access points.</td>
+</tr>
+
+<tr>
+<td><code>/api/network/{mac}</code></td>
+<td>POST</td>
+<td>Changes the enabled access points for the specified MAC address.</td>
+</tr>
+</table>
+
+### Messages
+#### POST <code>/api/network/{mac}</code>
+* Request:
+```json
+[
+enable_on: [ "9d7034c5008b11e4b714c8bcc8a0a80d", "393464c5008b11e4b714c8bcc8a92637" ]
+disable_on: [ "1d7034c5008b11e4b714c8bcc8a0a803", "a93464c5008b11e4b714c8bcc8a92632" ]
+]
+```
+* Response (POST): No data (HTTP Status: 204)
