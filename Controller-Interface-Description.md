@@ -183,6 +183,7 @@ This interface also provides the current status of the access points which can b
     "registered_at": "Mon, 14 Jul 2014 13:14:16 -0000",
     "position_x": 100.0,
     "position_y": 100.0,
+    "location_service_id": "loc_ap1",
     "assigned_ue_list": [
         "/api/ue/fee4203a0b4711e4af87c8bcc8a0a80d",
         "/api/ue/fee74f4f0b4711e49673c8bcc8a0a80d",
