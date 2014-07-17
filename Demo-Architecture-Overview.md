@@ -9,7 +9,7 @@ The API server offers a RESTful API which is available over Internet and local W
 
 #### API
 * Demo GUI: Polls the system state (e.g. power state of APs)
-* Location Service: Periodically updates (1 update/s) the current location of the users (user equipment) 
+* Location Service: Periodically updates (1 update/s) the current location of the users (user equipment). It also updates the position of the access points (once when the system is started).  
 * User equipment (UE): Updates its state (e.g. active application, traffic demand, ...) when something changes. It also polls the system state from the backend (e.g. to know to which AP it is assigned at the moment). Push notifications can be used to trigger these polling actions when needed.
 
 #### Controller:
