@@ -5,4 +5,4 @@ Welcome to the GTDemo-2015 wiki!
 
 ### Interfaces
 * [Controller interface description (public RESTful interface)](https://github.com/mobimesh/GTDemo-2015/wiki/Controller-Interface-Description)
-* [Decision algorithm plugin interface] (https://github.com/mobimesh/GTDemo-2015/wiki/Resource-Management-Algorithm-Interface)
+* [Resource management algorithm interface description (Python)] (https://github.com/mobimesh/GTDemo-2015/wiki/Resource-Management-Algorithm-Interface)
