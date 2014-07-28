@@ -5,5 +5,4 @@ Welcome to the GTDemo-2015 wiki!
 
 ### Interfaces
 * [Controller interface description (public RESTful interface)](https://github.com/mobimesh/GTDemo-2015/wiki/Controller-Interface-Description)
-* TODO: Access point power management interface
-* TODO: Decision algorithm plugin interface
+* [Decision algorithm plugin interface] (https://github.com/mobimesh/GTDemo-2015/wiki/Resource-Management-Algorithm-Interface)
