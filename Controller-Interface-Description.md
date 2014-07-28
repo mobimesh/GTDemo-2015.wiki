@@ -69,6 +69,7 @@ This interface can be used by four other components:
     "position_y": 0,
     "display_state": 0,
     "active_application": "com.android.browser",
+    "wifi_mac": "00:8a:32:ce:fd:7e"
 }
 ```
 TODO: Extend this: How is ongoing data transmission (e.g. video stream) on UE described? Receiving yes/no? Bytes/s?
@@ -104,7 +105,8 @@ TODO: Extend this: How is ongoing data transmission (e.g. video stream) on UE de
     "position_x": 0.0,
     "position_y": 0.0,
     "location_service_id": "node1",
-    "device_id": "device-1"
+    "device_id": "device-1",
+    "wifi_mac": "00:8a:32:ce:fd:7e"
 }
 ```
 TODO: Extend this...
