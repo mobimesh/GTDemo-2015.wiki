@@ -125,7 +125,7 @@ We will use a 3rd party location service in the demo. So the location of a UE is
 <tr>
 <td><code>/api/location</code></td>
 <td>POST</td>
-<td>Delivers new location data. The location is mapped to the UE which has the same location identifier. If there is no matching UE in the system this call will not change anything.</td>
+<td>Delivers new location data. The location is mapped to the UE which has the same location identifier. Attention: The new location is internally only assigned to the UE after an following UE update (PUT). Not directly when this location endpoint is triggered.</td>
 </tr>
 </table>
 
@@ -139,7 +139,6 @@ We will use a 3rd party location service in the demo. So the location of a UE is
     "position_y": 0
 }
 ```
-TODO: What is the correct location format of the location service?
 * Response: No data (HTTP Status: 204)
 
 ## Access Point Status
