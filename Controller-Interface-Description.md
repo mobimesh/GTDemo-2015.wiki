@@ -144,9 +144,9 @@ A description of the fields is given at the bottom of this section.
 
 <table>
 <tr>
-<th>Field</th>
-<th>Type</th>
-<th>Mandatory<br>Optional<br>Response</th>
+<th width="280">Field</th>
+<th width="80">Type</th>
+<th width="130">Mandatory<br>Optional<br>Response</th>
 <th>Description</th>
 </tr>
 
