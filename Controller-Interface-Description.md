@@ -154,95 +154,97 @@ A description of the fields is given at the bottom of this section.
 <td><code>device_id</code></td>
 <td>String</td>
 <td>m</td>
-<td>...</td>
+<td>Name of the device. Can be used by GUI.</td>
 </tr>
 
 <tr>
 <td><code>display_state</code></td>
 <td>Integer</td>
 <td>m</td>
-<td>...</td>
+<td>Display on/off = 1/0</td>
 </tr>
 
 <tr>
 <td><code>location_service_id</code></td>
 <td>String</td>
 <td>m</td>
-<td>...</td>
+<td>Maps to the third party location service.</td>
 </tr>
 
 <tr>
 <td><code>position_x</code></td>
 <td>Float</td>
 <td>o</td>
-<td>...</td>
+<td>Current position. Can be set directly.</td>
 </tr>
 
 <tr>
 <td><code>position_y</code></td>
 <td>Float</td>
 <td>o</td>
-<td>...</td>
+<td>Current position. Can be set directly.</td>
 </tr>
 
 <tr>
 <td><code>active_application_package</code></td>
 <td>String</td>
 <td>o</td>
-<td>...</td>
+<td>Package name of the active application.</td>
 </tr>
 
 <tr>
 <td><code>active_application_activity</code></td>
 <td>String</td>
 <td>o</td>
-<td>...</td>
+<td>Activity name of the active application.</td>
 </tr>
 
 <tr>
 <td><code>wifi_mac</code></td>
 <td>String</td>
 <td>m</td>
-<td>...</td>
+<td>MAC address of Wifi interface.</td>
 </tr>
 
 <tr>
 <td><code>*_*_bytes</code></td>
 <td>Integer</td>
 <td>o</td>
-<td>...</td>
+<td>Bytes send/received per interface.</td>
 </tr>
 
 <tr>
 <td><code>*_*_bytes_per_second</code></td>
 <td>Float</td>
 <td>o</td>
-<td>...</td>
+<td>Bytes/s currently send/received per interface.</td>
 </tr>
 
 <tr>
 <td><code>uuid</code></td>
 <td>String</td>
 <td>r</td>
-<td>...</td>
+<td>Backend identifier.</td>
 </tr>
 
 <tr>
 <td><code>uri</code></td>
 <td>URI</td>
 <td>r</td>
-<td>...</td>
+<td>API address of this UE.</td>
 </tr>
 
 <tr>
 <td><code>assigned_access_point</code></td>
 <td>URI</td>
 <td>r</td>
-<td>...</td>
+<td>API address of the access point currently assigned to this UE (result of the management algorithm). Only in response.</td>
 </tr>
 
 
 </table>
+
+Information like active application or send/received bytes is provides by the Android SDK and can be send by the monitoring application on the device.
 
 ## 3rd Party Location Service
 We will use a 3rd party location service in the demo. So the location of a UE is not transmitted within context updates done by the UE. To make the integration of the location service easier an additional endpoint for location updates is provided. Each update contains an identifier, which is used to map locations to UEs. This endpoint can also be used to set the location of an access point.
