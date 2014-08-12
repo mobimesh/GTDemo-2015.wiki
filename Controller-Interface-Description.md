@@ -62,17 +62,34 @@ This interface can be used by four other components:
 #### POST <code>/api/ue</code> and PUT <code>/api/ue/{id}</code>
 * Request:
 ```json
-{
-    "device_id": "device-identifier-1",
-    "location_service_id": "node1",
-    "position_x": 0,
-    "position_y": 0,
-    "display_state": 0,
-    "active_application": "com.android.browser",
-    "wifi_mac": "00:8a:32:ce:fd:7e"
+{  
+   "device_id":"UE-UPB1",
+   "display_state":1,
+   "location_service_id":"node1",
+   "position_x":0.0,
+   "position_y":0.0,
+   "rx_mobile_bytes":11148,
+   "rx_mobile_bytes_per_second":0.0,
+   "rx_total_bytes":83518207,
+   "rx_total_bytes_per_second":130.82260131835938,
+   "rx_wifi_bytes":83507059,
+   "rx_wifi_bytes_per_second":130.82260131835938,
+   "tx_mobile_bytes":2713,
+   "tx_mobile_bytes_per_second":0.0,
+   "tx_total_bytes":6908172,
+   "tx_total_bytes_per_second":103.07235717773438,
+   "tx_wifi_bytes":6905459,
+   "tx_wifi_bytes_per_second":103.07235717773438,
+   "active_application_activity":"com.google.android.apps.youtube.app.WatchWhileActivity",
+   "active_application_package":"com.google.android.youtube",
+   "wifi_mac":"00:11:22:33:44:55"
 }
 ```
-TODO: Extend this: How is ongoing data transmission (e.g. video stream) on UE described? Receiving yes/no? Bytes/s?
+
+ATTENTION: This is always a full example of all data fields which can be send to the backend. However, only some of them are mandatory. The usage of these information also depends on the implementation of used management algorithm (e.g. the algorithm is triggered by active application vs. algorithm is triggered by display_state).
+A description of the fields is given at the bottom of this section.
+
+
 * Response (POST):
 ```json
 [
@@ -94,23 +111,52 @@ TODO: Extend this: How is ongoing data transmission (e.g. video stream) on UE de
 #### GET <code>/api/ue/{id}</code>
 * Response:
 ```json
-{
-    "display_state": 0,
-    "uuid": "ff0616e10b4711e4a2adc8bcc8a0a80d",
-    "registered_at": "Mon, 14 Jul 2014 13:14:17 -0000",
-    "uri": "/api/ue/ff0616e10b4711e4a2adc8bcc8a0a80d",
-    "updated_at": "Mon, 14 Jul 2014 13:14:17 -0000",
-    "active_application": "com.android.browser",
-    "assigned_accesspoint": "/api/accesspoint/fe36d68c0b4711e49019c8bcc8a0a80d",
-    "position_x": 0.0,
-    "position_y": 0.0,
-    "location_service_id": "node1",
-    "device_id": "device-1",
-    "wifi_mac": "00:8a:32:ce:fd:7e"
+{  
+   "active_application_activity":"com.google.android.apps.youtube.app.WatchWhileActivity",
+   "active_application_package":"com.google.android.youtube",
+   "assigned_accesspoint":"/api/accesspoint/3adacf6b222611e4b23ac8bcc8a0a80d",
+   "device_id":"UE-UPB1",
+   "display_state":1,
+   "location_service_id":"node1",
+   "position_x":0.0,
+   "position_y":0.0,
+   "registered_at":"Tue, 12 Aug 2014 15:40:51 -0000",
+   "rx_mobile_bytes":11148,
+   "rx_mobile_bytes_per_second":0.0,
+   "rx_total_bytes":83518207,
+   "rx_total_bytes_per_second":130.82260131835938,
+   "rx_wifi_bytes":83507059,
+   "rx_wifi_bytes_per_second":130.82260131835938,
+   "tx_mobile_bytes":2713,
+   "tx_mobile_bytes_per_second":0.0,
+   "tx_total_bytes":6908172,
+   "tx_total_bytes_per_second":103.07235717773438,
+   "tx_wifi_bytes":6905459,
+   "tx_wifi_bytes_per_second":103.07235717773438,
+   "updated_at":"Tue, 12 Aug 2014 15:42:01 -0000",  
+   "uri":"/api/ue/465e94fd222611e4a3fbc8bcc8a0a80d",
+   "uuid":"465e94fd222611e4a3fbc8bcc8a0a80d",
+   "wifi_mac":"00:11:22:33:44:55"
 }
 ```
-TODO: Extend this...
 
+### Fields
+
+<table>
+<tr>
+<th>Field</th>
+<th>Type</th>
+<th>Mandatory / Optional</th>
+<th>Description</th>
+</tr>
+
+<tr>
+<td><code>device_id</code></td>
+<td>String</td>
+<td>m</td>
+<td>...</td>
+</tr>
+</table>
 
 ## 3rd Party Location Service
 We will use a 3rd party location service in the demo. So the location of a UE is not transmitted within context updates done by the UE. To make the integration of the location service easier an additional endpoint for location updates is provided. Each update contains an identifier, which is used to map locations to UEs. This endpoint can also be used to set the location of an access point.
