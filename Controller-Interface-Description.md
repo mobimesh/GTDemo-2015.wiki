@@ -20,8 +20,8 @@ This interface can be used by four other components:
 ### Endpoints
 <table>
 <tr>
-<th>Endpoint</th>
-<th>Method</th>
+<th width="240">Endpoint</th>
+<th width="100">Method</th>
 <th>Description</th>
 </tr>
 
@@ -163,8 +163,8 @@ We will use a 3rd party location service in the demo. So the location of a UE is
 
 <table>
 <tr>
-<th>Endpoint</th>
-<th>Method</th>
+<th width="240">Endpoint</th>
+<th width="100">Method</th>
 <th>Description</th>
 </tr>
 
@@ -192,8 +192,8 @@ This interface also provides the current status of the access points which can b
 
 <table>
 <tr>
-<th>Endpoint</th>
-<th>Method</th>
+<th width="240">Endpoint</th>
+<th width="100">Method</th>
 <th>Description</th>
 </tr>
 
