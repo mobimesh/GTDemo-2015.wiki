@@ -334,15 +334,15 @@ This interface provides access to the network infrastructure so that controller 
 
 <table>
 <tr>
-<th>Endpoint</th>
-<th>Method</th>
+<th width="240">Endpoint</th>
+<th width="100">Method</th>
 <th>Description</th>
 </tr>
 
 <tr>
 <td><code>/api/network/{mac}</code></td>
-<td>POST</td>
-<td>Changes the enabled access points for the specified MAC address.</td>
+<td>PUT</td>
+<td>Changes the enabled access points for the specified MAC address. <small> Attention: Changed POST to PUT fitting better to REST pattern.</td>
 </tr>
 
 <tr>
