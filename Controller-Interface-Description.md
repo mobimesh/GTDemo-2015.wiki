@@ -1,8 +1,6 @@
 Interface description of the controller (backend) component used by UE, LocationService and GUI.
 
-* Remark 1: This page contains some early ideas for the controller interface. It is far from being complete or fixed. Feel free to edit this page and add own ideas.
-* Remark 2: The interfaces for the decision plugin and for the power management of the access points are not part of this page.
-
+* Remark: This page contains some early ideas for the controller interface. It is far from being complete or fixed. Feel free to edit this page and add own ideas.
 ***
 
 The controller component offers a RESTful interface which is available over the internet and over the local network.
@@ -413,5 +411,13 @@ This interface provides access to the network infrastructure so that controller 
 ```
 * Planned power states: "radio_on", "radio_off"
 
-#### PUT <code>/api/network/accesspoint/{uuid}/power_state/{state}</code>
+#### PUT <code>/api/network/accesspoint/{uuid}/power_state</code>
+* Request:
+```json
+{
+   "power_state": "radio_on"
+}
+```
+ATTENTION: This was changed by Manuel, because a request like PUT <code>/api/network/accesspoint/{uuid}/power_state/{state}</code> is not valid in terms of the REST pattern.
+
 * Response (PUT): No data (HTTP Status: 204)
