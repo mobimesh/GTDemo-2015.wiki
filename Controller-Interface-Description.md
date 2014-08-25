@@ -330,7 +330,11 @@ This interface also provides the current status of the access points which can b
 (for available power states see below)
 
 ## Network manager
-This interface provides access to the network infrastructure so that controller can issue real-time configuration commands to the access points.
+This interface provides access to the network infrastructure so that controller can issue real-time configuration commands to the access points. 
+
+This interface does not provide further WiFi information, like SSIDs. These information can be specified by the backend controller's configuration file.
+
+Attention: All UUIDs are assumed to be fixed between system restarts, so that each physical AP can be identified (e.g. in configuration files).
 
 <table>
 <tr>
