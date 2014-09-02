@@ -324,7 +324,8 @@ This interface also provides the current status of the access points which can b
     ],
     "power_state": "radio_on",
     "device_id": "AP1",
-    "ssid": "WLAN1"
+    "ssid": "WLAN1",
+    "psk": "Secret_or_null"
 }
 ```
 (for available power states see below)
