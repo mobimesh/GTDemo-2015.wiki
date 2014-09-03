@@ -9,4 +9,4 @@ Welcome to the GTDemo-2015 wiki!
 
 ### Code
 * [Backend project on GitHub (UPB)](https://github.com/mpeuster/mt_backend)
-* [Localization System project on GitHub (PoliMI)]
+* [Localization System project on GitHub (PoliMI)](https://)
