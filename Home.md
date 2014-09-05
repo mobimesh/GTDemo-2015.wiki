@@ -9,3 +9,4 @@ Welcome to the GTDemo-2015 wiki!
 
 ### Code
 * [Backend project on GitHub (UPB)](https://github.com/mpeuster/mt_backend)
+* [Localization and GUI project on GitHub (PoliMI)(https://github.com/aleredondi/mobiwsn-localization) 
