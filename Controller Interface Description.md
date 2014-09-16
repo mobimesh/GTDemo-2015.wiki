@@ -257,7 +257,7 @@ We will use a 3rd party location service in the demo. So the location of a UE is
 <tr>
 <td><code>/api/location</code></td>
 <td>POST</td>
-<td>Delivers new location data. The location is mapped to the UE which has the same location identifier. Attention: The new location is internally only assigned to the UE after an following UE update (PUT). Not directly when this location endpoint is triggered.</td>
+<td>Delivers new location data. The location is mapped to all UEs and APs which has the same location identifier.</td>
 </tr>
 </table>
 
