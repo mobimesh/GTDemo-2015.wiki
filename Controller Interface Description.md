@@ -387,7 +387,12 @@ Attention: All UUIDs are assumed to be fixed between system restarts, so that ea
     ]
 }
 ```
-* Response (POST): No data (HTTP Status: 204)
+
+NOTE 1: the <code>Content-Type</code> HTTP header must be set to <code>application/json</code>
+
+NOTE 2: the device address <code>{mac}</code> must be urlencoded (for example <code>aa:bb:cc:dd:ee:ff</code> becomes <code>aa%3Abb%3Acc%3Add%3Aee%3Aff</code>
+
+* Response (PUT): No data (HTTP Status: 204)
 
 #### GET <code>/api/network/accesspoint</code>
 * Response:
@@ -423,6 +428,6 @@ Attention: All UUIDs are assumed to be fixed between system restarts, so that ea
    "power_state": "radio_on"
 }
 ```
-ATTENTION: This was changed by Manuel, because a request like PUT <code>/api/network/accesspoint/{uuid}/power_state/{state}</code> is not valid in terms of the REST pattern.
+NOTE 1: the <code>Content-Type</code> HTTP header must be set to <code>application/json</code>
 
 * Response (PUT): No data (HTTP Status: 204)
