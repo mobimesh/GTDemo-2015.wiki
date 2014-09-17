@@ -365,7 +365,7 @@ Attention: All UUIDs are assumed to be fixed between system restarts, so that ea
 
 
 <tr>
-<td><code>/api/network/accesspoint/{uuid}/power_state/{state}</code></td>
+<td><code>/api/network/accesspoint/{uuid}/power_state</code></td>
 <td>PUT</td>
 <td>Set the access point power state.</td>
 </tr>
