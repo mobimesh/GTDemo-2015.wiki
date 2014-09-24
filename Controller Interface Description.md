@@ -322,7 +322,7 @@ This interface also provides the current status of the access points which can b
         "/api/ue/fee74f4f0b4711e49673c8bcc8a0a80d",
         "/api/ue/fee8f42b0b4711e4adb8c8bcc8a0a80d"
     ],
-    "power_state": "radio_on",
+    "power_state": 1,
     "device_id": "AP1",
     "ssid": "WLAN1",
     "bssid": "ff:ff:ff:ff:ff:ff"
