@@ -424,6 +424,34 @@ NOTE 2: the device address <code>{mac}</code> must be urlencoded (for example <c
 ```
 * "Offline" access points are the ones not available for usage since can't be controlled by the Network Manager (i.e. not powered, not reachable, out of order, etc.)
 
+#### GET <code>/api/network/accesspoint/{uuid}/info</code>
+* Response:
+```json
+{
+    "name": "open-space-2",
+    "serial": "00156195a7c1",
+    "uuid": "c3b4a156913a37bf8e11e0bf756fcd9f"
+}
+```
+
+#### GET <code>/api/network/accesspoint/{uuid}/stats</code>
+* Response:
+```json
+{
+    "aps": [
+        {
+            "name": "vap0",
+            "rxbyte": 18302973,
+            "rxpkt": 18218,
+            "timestamp": 1411980443,
+            "txbyte": 18850563,
+            "txpkt": 19392
+        }
+    ]
+}
+```
+* Planned power states: "radio_on", "radio_off"
+
 #### GET <code>/api/network/accesspoint/{uuid}/power_state</code>
 * Response:
 ```json
