@@ -356,6 +356,18 @@ Attention: All UUIDs are assumed to be fixed between system restarts, so that ea
 <td>Retrieves the access points list, grouped by usage availability.</td>
 </tr>
 
+<tr>
+<td><code>/api/network/accesspoint/{uuid}/info</code></td>
+<td>GET</td>
+<td>Retrieves the access point info like name and serial number.</td>
+</tr>
+
+<tr>
+<td><code>/api/network/accesspoint/{uuid}/stats</code></td>
+<td>GET</td>
+<td>Retrieves the access point statistics foreach active radio.</td>
+</tr>
+
 
 <tr>
 <td><code>/api/network/accesspoint/{uuid}/power_state</code></td>
