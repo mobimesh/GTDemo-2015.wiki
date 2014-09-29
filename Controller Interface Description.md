@@ -7,8 +7,8 @@ The controller component offers a RESTful interface which is available over the 
 
 This interface can be used by four other components:
 
-* **UE --> Controller:** UE registers itself and updates its context (status) e.g. display on/off or stream on/off.
-* **Location Service --> Controller:** The 3rd party location service can inject location information of registered UE.
+* **[UE --> Controller](#user-equipment):** UE registers itself and updates its context (status) e.g. display on/off or stream on/off.
+* **[Location Service --> Controller](#3rd-party-location-service):** The 3rd party location service can inject location information of registered UE.
 * **GUI <-- Controller:** The GUI can use this interface to pull the current system state e.g. the context of the UEs or the status of the access points.
 * **[Controller --> Network Manager](#network-manager):** The Controller can interact with the data network infrastructure (e.g. access points) by making requests to the Network Manager.
 
