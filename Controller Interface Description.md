@@ -450,7 +450,7 @@ NOTE 2: the device address <code>{mac}</code> must be urlencoded (for example <c
     ]
 }
 ```
-* Planned power states: "radio_on", "radio_off"
+* One entry foreach active radio (vap0, vap1, ..., vapX)
 
 #### GET <code>/api/network/accesspoint/{uuid}/power_state</code>
 * Response:
