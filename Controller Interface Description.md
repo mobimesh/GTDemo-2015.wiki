@@ -275,6 +275,7 @@ We will use a 3rd party location service in the demo. So the location of a UE is
 
 ## Access Point Status
 This interface also provides the current status of the access points which can be used for the demonstration GUI.
+UPDATE: Also includes network statistics of a the access point.
 
 <table>
 <tr>
@@ -325,7 +326,11 @@ This interface also provides the current status of the access points which can b
     "power_state": 1,
     "device_id": "AP1",
     "ssid": "WLAN1",
-    "bssid": "ff:ff:ff:ff:ff:ff"
+    "bssid": "ff:ff:ff:ff:ff:ff",
+    "rx_bytes":7625568,
+    "tx_bytes":7428406,
+    "rx_bytes_per_second":32105.68363463139,
+    "tx_bytes_per_second":32561.994423266344
 }
 ```
 (for available power states see below)
