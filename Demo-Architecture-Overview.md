@@ -1,5 +1,5 @@
 ## GT Demonstration Architecture Overview
-[[images/demo_architecture_overview.png]]
+[[images/system_architecture.png]]
 
 ## Backend Architecture Overview
 
@@ -19,14 +19,12 @@ The controller holdes the current system state (e.g. MongoDB based model) and of
 The AP power control layer is responsible to control the power management of the access points. It communicates with the controller over a well defined interface and can be exchanged to be compatible with different testbed setups (e.g. MobiMESH access points vs. UPB Smarter Phones testbed).
 
 #### Backend Architecture:
-[[images/controller_architecture.png]]
+[[images/mt_controller_architecture2.png]]
 
 ## UE <-> Backend Communication
 
 The following MSC describes the communication between UE and the backend when a user starts to use a data service (e.g. video stream) on the UE.
 
-Note: The MSC is just a first idea and far from being complete.
-
-[[images/msc_testbed.png]]
+[[images/msc_ue_backend.png]]
 
 
