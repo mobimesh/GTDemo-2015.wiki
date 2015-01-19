@@ -1,5 +1,8 @@
 Welcome to the GTDemo-2015 wiki!
 
+### Demo
+* [Setup Information](https://github.com/mobimesh/GTDemo-2015/wiki/Demo-Setup)
+
 ### Architecture
 * [Demo Architecture Overview](https://github.com/mobimesh/GTDemo-2015/wiki/Demo-Architecture-Overview)
 
