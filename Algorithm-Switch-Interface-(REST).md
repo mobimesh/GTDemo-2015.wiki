@@ -27,6 +27,7 @@ This interface is an extension to the public REST interface of the controller. I
 
 ### Messages
 #### GET <code>/api/algorithm</code>
+* Request: Empty
 * Response:
 ```json
 [
@@ -36,6 +37,7 @@ This interface is an extension to the public REST interface of the controller. I
 ```
 
 #### GET <code>/api/algorithm/selected</code>
+* Request: Empty
 * Response:
 ```json
 {
@@ -50,3 +52,5 @@ This interface is an extension to the public REST interface of the controller. I
     "selected": "GreedyMinActiveApsFullCoverage"
 }
 ```
+* Response:
+Code 204, Empty
