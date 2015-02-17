@@ -350,7 +350,7 @@ Attention: All UUIDs are assumed to be fixed between system restarts, so that ea
 </tr>
 
 <tr>
-<td><code>/api/network/{mac}</code></td>
+<td><code>/api/network/client/{mac}</code></td>
 <td>PUT</td>
 <td>Changes the enabled access points for the specified MAC address. <small> Attention: Changed POST to PUT fitting better to REST pattern.</td>
 </tr>
