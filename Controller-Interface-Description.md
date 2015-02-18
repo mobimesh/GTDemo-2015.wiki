@@ -404,7 +404,7 @@ Attention: All UUIDs are assumed to be fixed between system restarts, so that ea
     "uuid": "c3b4a156913a37bf8e11e0bf756fcd9f"
 }
 ```
-* if the specified MAC address is not found on online devices no data is returned (HTTP Status: 204)
+NOTE 1: if the specified MAC address is not found on online devices no data is returned (HTTP Status: 204)
 
 ### Messages
 #### PUT <code>/api/network/client/{mac}</code>
