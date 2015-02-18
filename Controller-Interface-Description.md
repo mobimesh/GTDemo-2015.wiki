@@ -352,7 +352,7 @@ Attention: All UUIDs are assumed to be fixed between system restarts, so that ea
 <tr>
 <td><code>/api/network/client/{mac}</code></td>
 <td>GET</td>
-<td>Return the current access point for the specified MAC address (not the enabled ones but the one which that MAC is associated to!). <small></td>
+<td>Return the current access point for the specified MAC address (not the enabled ones but the one which that MAC is associated to). <small></td>
 </tr>
 
 <tr>
@@ -394,6 +394,17 @@ Attention: All UUIDs are assumed to be fixed between system restarts, so that ea
 </tr>
 
 </table>
+
+### Messages
+#### GET <code>/api/network/client/{mac}</code>
+* Response:
+```json
+{
+    "name": "open-space-2",
+    "uuid": "c3b4a156913a37bf8e11e0bf756fcd9f"
+}
+```
+* if the specified MAC address is not found on online devices no data is returned (HTTP Status: 204)
 
 ### Messages
 #### PUT <code>/api/network/client/{mac}</code>
