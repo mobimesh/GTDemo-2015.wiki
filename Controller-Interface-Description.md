@@ -351,6 +351,12 @@ Attention: All UUIDs are assumed to be fixed between system restarts, so that ea
 
 <tr>
 <td><code>/api/network/client/{mac}</code></td>
+<td>GET</td>
+<td>Return the current access point for the specified MAC address (not the enabled ones but the one which that MAC is associated to!). <small></td>
+</tr>
+
+<tr>
+<td><code>/api/network/client/{mac}</code></td>
 <td>PUT</td>
 <td>Changes the enabled access points for the specified MAC address. <small> Attention: Changed POST to PUT fitting better to REST pattern.</td>
 </tr>
